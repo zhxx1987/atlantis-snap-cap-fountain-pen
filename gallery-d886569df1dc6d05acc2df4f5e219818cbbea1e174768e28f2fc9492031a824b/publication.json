@@ -1,0 +1,18 @@
+{
+  "schema": "atlantis-gallery-publication/1",
+  "approval_digest": "d886569df1dc6d05acc2df4f5e219818cbbea1e174768e28f2fc9492031a824b",
+  "files": [
+    {
+      "file": "interaction.json",
+      "bytes": 1050,
+      "sha256": "a0f82c43156c7cb608774457c071430a136edbbec7bf6d8aea2c18e6e504a1b5",
+      "destination": "creator-pages"
+    },
+    {
+      "file": "preview/pen.glb",
+      "bytes": 6925132,
+      "sha256": "57937d9356760247fc17ae08321a0d97275684fdbc73f5cadd3ab103f809c850",
+      "destination": "creator-pages"
+    }
+  ]
+}

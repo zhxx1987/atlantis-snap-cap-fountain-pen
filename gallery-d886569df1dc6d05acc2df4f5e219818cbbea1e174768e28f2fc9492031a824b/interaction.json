@@ -1,0 +1,15 @@
+{
+  "schema":"atlantis-gallery-interactions/2",
+  "normalCreaseDegrees":45,
+  "joints":[
+    {"id":"cap","node":"cap","kind":"translation","axis":[0,0,-1],"limits":[0,0.078],"speed":0.035,"slider":false},
+    {"id":"barrel_turn","node":"barrel_twist","kind":"rotation","axis":[0,0,1],"limits":[0,18.84955592153876],"speed":6.283185307179586,"slider":false},
+    {"id":"barrel_pitch","node":"barrel_slide","kind":"translation","axis":[0,0,1],"limits":[0,0.00225],"speed":0.00075,"slider":false}
+  ],
+  "buttons":[
+    {"id":"uncap","label":"Remove Cap","actions":[{"type":"set","joint":"cap","value":0.078}]},
+    {"id":"cap_on","label":"Insert Cap","actions":[{"type":"set","joint":"cap","value":0}]},
+    {"id":"unscrew","label":"Unscrew Barrel (3 Turns)","actions":[{"type":"set","joint":"barrel_turn","value":18.84955592153876},{"type":"set","joint":"barrel_pitch","value":0.00225}]},
+    {"id":"screw","label":"Screw Barrel Closed","actions":[{"type":"set","joint":"barrel_turn","value":0},{"type":"set","joint":"barrel_pitch","value":0}]}
+  ]
+}
